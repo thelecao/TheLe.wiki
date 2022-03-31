@@ -137,26 +137,45 @@ code index
 
 sudo mkdir -p /var/www/web1
 # Câu lệnh thường dùng khi thao tác với Docker Image
-#- docker images: Liệt kê các image
+docker images: Liệt kê các image
+
 docker image build: Build image từ file Dockerfile.
+
 docker image history: Hiện thị lịch sử của image.
+
 docker image import: Import nội dung từ tarball để tạo ra filesystem của image.
+
 docker image inspect: Hiển thị thông tin chi tiết của một hoặc nhiều image.
+
 docker image load: Nạp image từ file *.tar hoặc STDIN.
+
 docker image prune: Xóa các image không sử dụng.
+
 docker image pull: Pull một image hoặc repository từ Docker HUB đăng ký.
+
 docker image push: Đẩy image, repository lên Docker HUB.
+
 docker image save: Lưu một hoặc nhiều image vào file *.tar.
+
 docker image tag: Gắn tag cho TARGET_IMAGE tương ứng với SOURCE_IMAGE.
+
 # Câu lệnh thường dùng khi thao tác với Docker Container.
 docker container commit: Tạo image mới từ những thay đổi của container.
+
 docker container create: Tạo container mới.
+
 docker container exec: Chạy các command khi container đang hoạt động.
+
 docker container kill: Chấm dứt hoạt động của một hoặc nhiều container.
+
 docker container pause: Tạm dừng tất cả tiến trình bên trong một hoặc nhiều container.
+
 docker container run: Chạy các command trong một container mới.
+
 docker container start: Chạy một container hoặc nhiều container đã dừng.
+
 docker container rename: Đổi tên container.
+
 docker containedr restart: Khởi động lại một hoặc nhiều container.
 
 #The following example starts a Redis container and configures it to always restart unless it is explicitly stopped or Docker is restarted.
