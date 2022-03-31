@@ -137,7 +137,7 @@ code index
 
 sudo mkdir -p /var/www/web1
 # Câu lệnh thường dùng khi thao tác với Docker Image
-#docker images: Liệt kê các image
+#- docker images: Liệt kê các image
 docker image build: Build image từ file Dockerfile.
 docker image history: Hiện thị lịch sử của image.
 docker image import: Import nội dung từ tarball để tạo ra filesystem của image.
