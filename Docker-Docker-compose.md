@@ -17,7 +17,6 @@ sudo curl -L "<https://github.com/docker/compose/releases/download/1.24.1/docker
 yum install git
 
 git clone https://github.com/zabbix/zabbix-docker.git
-![image](https://user-images.githubusercontent.com/61182930/160977801-1942ef78-ddf9-4565-ac90-3f15d4b1b617.png)
 
 ##git reset --hard
 
