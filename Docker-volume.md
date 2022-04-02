@@ -6,7 +6,9 @@ Nguồn: docs.docker.com
 Có 3 kiểu mount của Docker Storage đó là:
 
 Volumes: Mount-point sẽ nằm ở /var/lib/docker/volumes/ của Docker Host và được quản lý bằng Docker.
+
 bind mounts: Mount-point có thể nằm ở bất kỳ đâu Docker Host không được quản lý bởi Docker.
+
 tmpfs mounts: Data sẽ được lưu vào memory của Docker Host và sẽ mất đi khi khởi động lại hoặc stop container.
 -v và -mount flag
 
