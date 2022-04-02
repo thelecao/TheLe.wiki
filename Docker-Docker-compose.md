@@ -91,8 +91,6 @@ docker search centos
 #- List các image đang có
 docker imadocge ls
 
-# Xóa image
-sudo docker rmi [Image ID]
 Chú ý: Các image mà có container đang chạy thì sẽ không xóa được mà phải xóa container liên quan tới nó trước
 Lưu ý bản chính thức chỗ office có chữ ok
 
@@ -109,6 +107,7 @@ docker run -d
 
 #-p mở port
  docker run --privileged -d -p 80:80 [Image Name] /sbin/init
+ 
 docker run --privileged -d -p 80:80 centos:7 /sbin/init
 
 # Vào một container để chạy lệnh 
@@ -130,8 +129,11 @@ exit
 
 # - Tạo image để triển khai cho máy khác
 Sau đó bạn sử dụng lệnh docker push <your_hub_username>/<your_repository> để đưa image lên trên Docker Hub.
+
 docker commit -m "Comment" -a "Tác giả"  [Container ID] [Image Name]
+
 image name thelecao/projec01 tên dockerhub/project
+
 docker commit -m "Centos Project01" -a "le cao the" 8109d85457b9 thelecao/project01:v1
 
 # - Đăng nhập vào docker/hub
@@ -148,9 +150,6 @@ sudo docker ps -a
 
 #- Xem trạng thái container
 docker container ls -a
-
-# Xóa containner
-sudo docker rm [Container ID]
 
 # Stop container
 docker container stop [Container ID]
@@ -169,15 +168,18 @@ docker stop $(docker ps -a -q)
 
 #- Lệnh xóa toàn bộ container
 sudo docker rm -f $(docker ps -a -q)
+# Xóa containner
+sudo docker rm [Container ID]
 
-# Lỗi got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get "http://%2Fvar%2Frun%2Fdocker.sock/v1.24/containers/json?all=1": dial unix /var/run/docker.sock: connect: permission denied
-sudo chmod 666 /var/run/docker.sock
-
-
+# Xóa image
+sudo docker rmi [Image ID]
 # Lệnh xóa toàn bộ image
 sudo docker rmi -f $(docker images -a -q)
 xoá image 
 docker rmi
+
+# Lỗi got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get "http://%2Fvar%2Frun%2Fdocker.sock/v1.24/containers/json?all=1": dial unix /var/run/docker.sock: connect: permission denied
+sudo chmod 666 /var/run/docker.sock
 
 # Tạo Folder lồng nhau.
 -p
