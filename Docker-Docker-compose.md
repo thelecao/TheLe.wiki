@@ -18,6 +18,8 @@ yum install git
 
 git clone https://github.com/zabbix/zabbix-docker.git
 
+##git reset --hard
+
 # Các lệnh trong Dockerfile
 FROM: Lấy 1 image trên docker hub
 
@@ -43,9 +45,7 @@ EXPOSE: khai báo port lắng nghe của image
 
 VOLUME: tạo một điểm gắn thư mục để truy cập và lưu trữ data.
 
-##git reset --hard
-
-Cài docker và docker-compose trên EC2/AWS và Windows
+# Cài docker và docker-compose trên EC2/AWS và Windows
 sudo yum update -y
 
 sudo yum install -y docker
