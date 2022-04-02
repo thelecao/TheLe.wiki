@@ -276,7 +276,7 @@ docker containedr restart: Khởi động lại một hoặc nhiều container.
 
  docker update --restart unless-stopped redis
 
-# And this command will ensure all currently running containers will be restarted unless stopped. cho all docker container
+# And this command will ensure all currently running containers will be restarted unless stopped. set lệnh restart cho all docker container
 
  docker update --restart unless-stopped $(docker ps -q)
 
