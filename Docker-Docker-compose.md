@@ -147,8 +147,8 @@ Là một nơi lưu trữ data nằm ngoài container, mục đích không làm 
 
 # Lệnh liên quan tới volume
 
-docker volume create        Tạo mạng mới
-docker volume inspect       Xem chi tiết mạng
+docker volume create        "Tạo mạng mới"
+docker volume inspect       "Xem chi tiết mạng"
 docker volume ls             Hiển thị những mạng đang có
 docker volume rm             Xóa volume
 docker volume prune         Xóa toàn bộ volume
