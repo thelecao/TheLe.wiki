@@ -1,14 +1,23 @@
 Welcome to the TheLe wiki!
-Docker
+# Docker
 https://www.youtube.com/watch?v=r6JiWwh-08c&list=PLwJr0JSP7i8At14UIC-JR4r73G4hQ1CXO
+
 https://www.youtube.com/watch?v=JbimtwkN40s&list=PLjCpH2Qpki-sTjdlYXE8AifSKQFa8ZL23&index=25
-Cài docker trên Centos
+
+# Cài docker trên Centos
+
 https://blog.zabbix.com/zabbix-docker-containers/7150/
+
 yum install update
+
 ##DOCKER##
+
 sudo yum install -y yum-utils device-mapper-persistent-data lvm2
+
 sudo yum-config-manager --add-repo https://download.docker.com/linux/centos/docker-ce.repo
+
 sudo yum install −y docker-ce
+
 sudo systemctl start docker
 
 ##DOCKER COMPOSE##
