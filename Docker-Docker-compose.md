@@ -182,9 +182,6 @@ sudo docker rmi -f $(docker images -a -q)
 xoá image 
 docker rmi
 
-# Lỗi got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get "http://%2Fvar%2Frun%2Fdocker.sock/v1.24/containers/json?all=1": dial unix /var/run/docker.sock: connect: permission denied
-sudo chmod 666 /var/run/docker.sock
-
 # Tạo Folder lồng nhau.
 -p
  cho phép ta tạo ra những thư mục con lồng trong nó)
@@ -299,6 +296,10 @@ docker network create --driver bridge name-network
 # Khi tạo một container, ấn định nó nối vào network có tên là name-network thì thêm vào tham số --network name-netowrk trong lệnh docker run. Khi một container có tên name-container đã được tạo, để thiết lập nó nối vào network có tên name-network.
 
 docker network connect name-network name-container
+
+# Lỗi got permission denied while trying to connect to the Docker daemon socket at unix:///var/run/docker.sock: Get "http://%2Fvar%2Frun%2Fdocker.sock/v1.24/containers/json?all=1": dial unix /var/run/docker.sock: connect: permission denied
+sudo chmod 666 /var/run/docker.sock
+
 
 
 
