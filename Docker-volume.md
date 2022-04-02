@@ -1,5 +1,7 @@
-Các kiểu mount của Docker Storage#
+# Các kiểu mount của Docker Storage
+
 Nguồn: docs.docker.com
+![image](https://user-images.githubusercontent.com/61182930/161360166-11cb19be-086e-4040-9725-85046bf9b5fc.png)
 
 Có 3 kiểu mount của Docker Storage đó là:
 
