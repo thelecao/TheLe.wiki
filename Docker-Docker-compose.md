@@ -47,33 +47,46 @@ VOLUME: tạo một điểm gắn thư mục để truy cập và lưu trữ dat
 
 Cài docker và docker-compose trên EC2/AWS và Windows
 sudo yum update -y
+
 sudo yum install -y docker
+
 sudo service docker start
+
 sudo usermod -a -G docker ec2-user
 
 Ubuntu: sudo snap install docker.
+
 sudo apt install docker
+
 sudo service docker start
 
 # Cài docker-compose
 Tải bản docker-compose đã được release, trong hướng dẫn này là bản docker-compose 1.24.1.
+
 sudo curl -L "<https://github.com/docker/compose/releases/download/1.24.1/docker-compose-$(uname -s)-$(uname -m)>" -o /usr/local/bin/docker-compose
+
 Phân quyền thực thi cho docker-compose 
 sudo chmod +x /usr/local/bin/docker-compose
+
 Tạo liên kết cho docker-compose để có thể thực hiện lệnh docker-compose
 sudo ln -s /usr/local/bin/docker-compose /usr/bin/docker-compose
+
 Sau khi cài đặt xong, kiểm tra lại phiên bản của docker-compose vừa thực hiện.
 docker-compose -v
 Docker 2/DevOps triển khai tạo Image, Container&Docker Hub cho khách hàng và đội lập trình
 Các lệnh với image
+
 # Tìm image để cài đặt
 docker search centos
+
 #- List các image đang có
 docker imadocge ls
+
 # Xóa image
 sudo docker rmi [Image ID]
 Chú ý: Các image mà có container đang chạy thì sẽ không xóa được mà phải xóa container liên quan tới nó trước
 Lưu ý bản chính thức chỗ office có chữ ok
+
 #- Pull image centos về
 down bản centos version 7 về
 docker pull centos:7
@@ -81,38 +94,44 @@ docker pull centos:7
 # Làm việc với container
 
 # Chạy một container từ image 
+
 #-d detach chạy nền backgroud
 docker run -d
+
 #-p mở port
  docker run --privileged -d -p 80:80 [Image Name] /sbin/init
 docker run --privileged -d -p 80:80 centos:7 /sbin/init
 
 # Vào một container để chạy lệnh 
 docker exec -it [Container ID] /bin/bash 
+
 Id centos là -it 8109d85457b9
+
 docker exec -it 8109d85457b9 /bin/bash 
 
-#- Cài đặt apache
+- Cài đặt apache
 yum -y install httpd
+
 systemctl start httpd
+
 systemctl enable httpd
 
-
-
-#- Thoát ra khỏi container
+ - Thoát ra khỏi container
 exit
 
-#- Tạo image để triển khai cho máy khác
+# - Tạo image để triển khai cho máy khác
 Sau đó bạn sử dụng lệnh docker push <your_hub_username>/<your_repository> để đưa image lên trên Docker Hub.
 docker commit -m "Comment" -a "Tác giả"  [Container ID] [Image Name]
 image name thelecao/projec01 tên dockerhub/project
 docker commit -m "Centos Project01" -a "le cao the" 8109d85457b9 thelecao/project01:v1
 
-#- Đăng nhập vào docker/hub
+# - Đăng nhập vào docker/hub
 docker login
 
-#- Đưa image lên docker hup để mọi người cùng sử dụng
+ Đưa image lên docker hup để mọi người cùng sử dụng
+
 docker push [Tên image]
+
 docker push tinhocthatladongian/project01:v1
  
 #- Check các container đang chạy
