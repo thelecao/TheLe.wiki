@@ -166,14 +166,18 @@ docker container attach [Container ID]
 #- Lệnh stop toàn bộ container
 docker stop $(docker ps -a -q)
 
-#- Lệnh xóa toàn bộ container
+# Lệnh xóa toàn bộ container
+
 sudo docker rm -f $(docker ps -a -q)
 # Xóa containner
+
 sudo docker rm [Container ID]
 
 # Xóa image
+
 sudo docker rmi [Image ID]
 # Lệnh xóa toàn bộ image
+
 sudo docker rmi -f $(docker images -a -q)
 xoá image 
 docker rmi
