@@ -107,10 +107,13 @@ docker container restart [Container ID]
 
 #- Pause container
 docker container pause  [Container ID]
+
 #- Truy cập vào các container đang chạy
 docker container attach [Container ID]
+
 #- Lệnh stop toàn bộ container
 docker stop $(docker ps -a -q)
+
 #- Lệnh xóa toàn bộ container
 sudo docker rm -f $(docker ps -a -q)
 
@@ -157,7 +160,7 @@ docker volume rm             Xóa volume
 
 docker volume prune         Xóa toàn bộ volume
 
-#2. Docker networks
+# 2. Docker networks
 Để kết nối các container trong cùng mạng hoặc khác mạng với nhau.
 
 Các câu lệnh thao tác với mạng
