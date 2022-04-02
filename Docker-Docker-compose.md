@@ -118,7 +118,7 @@ sudo docker rm -f $(docker ps -a -q)
 sudo chmod 666 /var/run/docker.sock
 
 
-#- Lệnh xóa toàn bộ image
+# Lệnh xóa toàn bộ image
 sudo docker rmi -f $(docker images -a -q)
 xoá image 
 docker rmi
@@ -137,15 +137,15 @@ code index
 
 sudo mkdir -p /var/www/web1
 
-#1. Docker volume
+# 1. Docker volume
 Là một nơi lưu trữ data nằm ngoài container, mục đích không làm mất data khi xóa container
 
-#Sử dụng Volume khi nào 
+# Sử dụng Volume khi nào 
 - Khi chia sẻ dữ liệu giữa nhiều container đang chạy.
 - Lưu dữ liệu tới một server remote hoặc cloud.
 - Khi cần backup, restore hoặc migrate dữ liệu từ Docker Host này sang Docker Host khác.
 
-#Lệnh liên quan tới volume
+# Lệnh liên quan tới volume
 
 docker volume create        Tạo mạng mới
 docker volume inspect       Xem chi tiết mạng
