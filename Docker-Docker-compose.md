@@ -169,16 +169,8 @@ sudo chmod 666 /var/run/docker.sock
 sudo docker rmi -f $(docker images -a -q)
 xoá image 
 docker rmi
-code index
-<html>
-  <head>
-    <title>Welcome to your website!</title>
-  </head>
-  <body>
-    <h1>Success! Trang web rửa xe!</h1>
-  </body>
-</html>
- Tạo Folder chứa code cho 2 website web1 và web2 (với tuỳ chọn
+
+# Tạo Folder lồng nhau.
 -p
  cho phép ta tạo ra những thư mục con lồng trong nó)
 
